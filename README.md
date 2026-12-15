@@ -102,5 +102,5 @@
 ## 6. 더 보기
 
 - 팀 저장소: [finscope-agent](https://github.com/KING-LEORIC/finscope-agent)
-- 내 커밋: `https://github.com/KING-LEORIC/finscope-agent/commits/dev?author=[GitHub 계정명]`
+- 내 커밋: `https://github.com/KING-LEORIC/finscope-agent/commits/dev?author=jinko0404`
 - C 담당 시험 결과: [reports/C/TEST_RESULTS.md](https://github.com/KING-LEORIC/finscope-agent/blob/dev/reports/C/TEST_RESULTS.md)
