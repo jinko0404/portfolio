@@ -19,6 +19,10 @@
 | 데이터 | DART 재무제표 + KRX 상장 목록, 상장기업 약 2,600개 |
 | 기술 | Python, FastAPI, Pydantic, pandas, SQLite, OpenAI API, React, pytest |
 
+### 담당 시스템 아키텍처
+<img width="703" height="346" alt="image" src="https://github.com/user-attachments/assets/8310da3a-8a40-4d40-850c-5d3766bad44c" />
+
+
 ![서비스 화면](https://github.com/KING-LEORIC/finscope-agent/raw/dev/docs/images/explore.png)
 
 재무 조건 검색, 기업 비교, 자연어 질의(Agent)를 지원하는 서비스입니다. **LLM이 재무 숫자를 지어내지 못하게 만드는 것**을 가장 중요한 설계 목표로 삼았습니다.
