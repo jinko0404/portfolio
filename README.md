@@ -1,110 +1,106 @@
 # 고진석 포트폴리오
 
-## 😃Intro
-안녕하세요, "지속적인 학습과 실천을 통해 성장하는 개발자" 고진석 입니다. 웹개발에 대한 열정을 가지고 있으며, 
-사용자 친화적인 사이트를 제작하고 운영하는 개발자가 되는 것을 목표로 하고 있습니다.
+> 정확성이 중요한 서비스에서 LLM을 통제하고, 그 결과를 수치로 검증하는 개발자입니다.
 
-## 🗂Project
-제가 진행해왔던 프로젝트입니다.
-팀장으로써 프로젝트를 진행할 때는 프로젝트의 일정 관리, 팀원들의 의견 조율 등의 경험을 할 수 있었으며
-팀원으로써 팀장의 지시나 요구사항에 따라 프로젝트를 진행을 하는 등의 경험을 쌓을 수 있었습니다.
+- GitHub: https://github.com/jinko0404
+- 이메일: kojinsug0404@gmail.com
+- 대표 프로젝트: [FinSight AI](https://github.com/KING-LEORIC/finscope-agent) (`dev` 브랜치)
 
-### 🛫1. Are You T(rip mate)?
-* 여행 동행 친구 모집 사이트(KH정보교육원 - 1조 팀프로젝트)
-  - 프로젝트 상세 설명 : [https://github.com/jinko0404/AreYouT.git](https://github.com/jinko0404/AreYouT.git)
-  - 개발 기간 : 2024년 2월 15일 ~ 2024년 2월 26일
-  - 담당 역할 : 팀장, MVC패턴을 활용한 관리자 기능(회원 관리, 1대1 문의쪽지함, 쪽지 관리, 게시판 관리) 구현, JSP를 통한 웹 페이지 제작
-* Back-End
-  - 사용 언어: JAVA
-  - 사용 기술: Spring FrameWork, OracleDB
-* Front-End
-  - 사용 언어: JavaScript/CSS/HTML
-  - 사용 기술: BootStrap, JQuery
-* 기능구현
-  - 관리자 페이지
-    ![image](https://github.com/2311PublicDataWebApp/AreYouT/assets/152952078/f1db10f9-66d8-49fd-8536-68f670ac1680)
-    * 체크 된 회원을 한번에 일괄적으로 묶어서 블랙리스트에 등록 할 수 있도록 구현
-      1)	체크된 회원 없이 블랙리스트 등록을 시도할 경우
-        - 회원값을 저장하는 배열의 길이가 0이므로 “체크된 회원이 없습니다.” 메세지 출력
-      2)	블랙리스트 등록 성공
-        - 체크된 회원의 목록이 저장된 배열을 구분자 “,”으로 연결하여 문자열로 변환하고 input 태그에 저장
-        - 회원들의 목록정보가 담긴 input태그의 value값을 RequestParam으로 가져와 배열로 변환하고 순차적으로 블랙리스트 등록 처리
-        - 선택된 회원 정보의 블랙리스트 등록 여부값을 모두 'N'에서 'Y'로 바꾼 뒤 자동 새로고침
-  - 검색 기능
-    ![image](https://github.com/jinko0404/portfolio/assets/152952078/10f4bc45-8f66-4a4e-9cb8-0e0e302d962d)
-    * 검색 타입과 키워드를 입력하여 원하는 검색 결과가 목록에 나타날 수 있도록 검색 구현
-      1)	select 태그를 이용하여 검색 타입 설정 후 input태그에 검색 키워드 입력
-      2)	타입과 키워드 값을 RequestParam을 이용하여 문자열 변수에 저장
-      3)	각각의 변수에 저장된 타입 값과 키워드 값에 따른 검색 결과를 목록창에 GET형식으로 요청하여 출력
-  - 쪽지 기능
-    ![image](https://github.com/jinko0404/portfolio/assets/152952078/0ef87099-7f8c-4de4-b003-9c7a2d6b3cd6)
-    * CRUD 형식으로 보낸 이와 받는 이 아이디를 쪽지 정보 테이블에 저장하여 쪽지를 주고받는 방식으로 쪽지기능 구현
-      1)	제목, 받는이, 내용 중 하나라도 안쓰고 전송 버튼을 누를 시
-        - 쪽지 정보를 DB서버에 입력하는 것을 실패하므로 “메세지 전송에 실패하였습니다.”메세지 출력
-      2)	쪽지 전송 성공
-        - 쪽지 정보가 DB서버에 저장되고 쪽지함 목록 페이지로 이동
+---
 
-### :wine_glass:2. Red Oasis
-* 와인 및 와이너리 정보 공유 커뮤니티(KH정보교육원 - 가팀 팀프로젝트)
-  - 프로젝트 상세 설명 : [https://github.com/jinko0404/RedOasis](https://github.com/jinko0404/RedOasis)
-  - 개발 기간 : 2024년 3월 11일 ~ 2024년 4월 01일
-  - 담당 역할 : 팀원, JSP를 통한 웹 페이지 제작 및 네이버 지도 API를 활용한 와이너리 소개 메뉴 및 와인 소개 메뉴 구현
-* Back-End
-  - 사용 언어: JAVA
-  - 사용 기술: Spring FrameWork, OracleDB
-* Front-End
-  - 사용 언어: JavaScript/CSS/HTML
-  - 사용 기술: BootStrap, JQuery, Ajax
-* 기능구현
-  - 와이너리 소개(와이너리 지도)
-    ![image](https://github.com/jinko0404/portfolio/assets/152952078/af0079d5-299c-4690-92da-ab1973e8d986)
-    * 와이너리 등록 시 해당 와이너리의 주소로 좌표 값을 구하여 해당 좌표에 마커 표시
-      1)	마커 클릭 시 해당 좌표의 와이너리 상세 소개 페이지 이동
-      2)	네이버 지도 API 활용
-      3)	마커에 마우스를 가져다 댈 시 해당 와이너리의 이름 표시
-  - 와인 소개
-   ![image](https://github.com/jinko0404/portfolio/assets/152952078/63a718d3-c3c8-4b27-84b3-739c518985e8)
-    * 키워드를 입력하여 원하는 검색 결과가 목록에 나타날 수 있도록 검색 구현
-    * 카테고리 별로 목록 조회 할 수 있도록 구현
-      1) 카테고리 혹은 키워드를 RequestParam으로 받아 온 뒤에 Keyword값이 null 일시 category값을 넘겨주어 SELECT문 실행
-         * 카테고리 값이 NULL일 시 전체 결과 출력
-      2) 키워드 값이 null이 아닐 시 Keyword 값을 넘겨주어서 SELECT문 실행후 이름을 기준으로 검색된 결과값 반환
-  - 댓글 기능
-    ![image](https://github.com/jinko0404/portfolio/assets/152952078/ad36c13c-fdb0-43b5-8c1b-6160e1272e29)
-    * CRUD 형식으로 구현
-      1)	별점 기능 구현 : 와인 번호와 별점을 저장 하여 각 댓글의 점수 평균을 구하여 와인에 별점 부여
-      2)	삭제 버튼 : 로그인한 세션의 회원 정보를 활용하여 자신이 쓴 댓글만 삭제버튼 출력
-      3)	댓글 작성 완료 시 redirect로 새로고침
-### :circus_tent:3. Fairy Town
-* 놀이동산 Fairy Town의 공식 홈페이지 제작(KH정보교육원 - ByKing팀 팀프로젝트)
-  - 프로젝트 상세 설명 : [https://github.com/jinko0404/FairyTown](https://github.com/jinko0404/FairyTown)
-  - 개발 기간 : 2024년 4월 03일 ~ 2024년 4월 30일
-  - 담당 역할 : 팀원, JSP를 통한 웹 페이지 제작 및 카카오 로그인 API를 활용한 간편 로그인 및 세션을 활용한 회원 기능(로그인, 회원가입, 로그아웃, 마이페이지) 제작
-                , 스프링 시큐리티를 활용한 권한(User, Admin)부여 및 인증&인가 구현 및 회원 관리 기능 구현(블랙리스트, 일반 회원 관리)
-* Back-End
-  - 사용 언어: JAVA
-  - 사용 기술: Spring Boot, OracleDB, Spring Security
-* Front-End
-  - 사용 언어: JavaScript/CSS/HTML
-  - 사용 기술: BootStrap, JQuery, Ajax
-* 기능구현
-  - 회원가입 페이지
-    ![image](https://github.com/jinko0404/portfolio/assets/152952078/7008ee40-f5dd-43b3-99ac-2f86e9922a60)
-    * 유효성 검사 추가, 유효성 검사 불충족 시 가입버튼 비활성화
-      1)	Daum 주소 API를 활용한 주소 검색 기능 추가
-      2)	이메일 인증 기능 추가, 인증번호 전송 버튼 클릭 시 인증번호가 해당 이메일에 전송 됨
-      3)	비밀번호는 passwordEncoder활용하여 해싱하여 저장
-  - 로그인 페이지
-   ![image](https://github.com/jinko0404/portfolio/assets/152952078/9359e6fd-cd93-4eed-88d7-5cf4f9c92363)
-    * 비밀번호는 해싱하여 DB내의 비밀번호 정보와 대조
-      1) 시큐리티 로그인과 연동하여 로그인한 계정의 권한에 따라 활동의 제한이 걸린다.
-      2) 카카오 간편 로그인 기능 도입(초기 로그인 회원 일 시 추가 정보 입력 페이지로 이동)
-  - 블랙리스트 등록 기능
-    ![image](https://github.com/jinko0404/portfolio/assets/152952078/35335f63-88c1-4f5c-8b07-023e1ddfe956)
-    * CRUD 형식으로 구현
-      1)	기간과 정지 사유를 적고 등록 버튼 누를 시 정지 등록일과 해제일, 사유와 회원 정보가 블랙리스트 DB에 추가
-      2)	관리자는 정지 회원의 사유와 정보를 확인하고 임의로 블랙리스트에서 삭제할 수 있다.
-      3)	정지 기간 해제일에 도달했을 시 DB서버에서 스케쥴러를 활용하여 자동으로 블랙리스트에서 해당 회원의 정보 삭제
-## 📞Contact
-  - 이메일 : kojinsug0404@gmail.com
-  - 깃허브 : https://github.com/jinko0404
+## 1. 프로젝트 한눈에 보기
+
+**FinSight AI · 공시 기반 기업 재무 탐색·비교·분석 AI Agent**
+
+| 항목 | 내용 |
+|---|---|
+| 기간 / 팀 | 2026.12 · 4인 팀 (PM·프론트, 데이터, AI, Agent·백엔드) |
+| 내 역할 | **AI Engineer** (재무 계산 엔진, LLM 분석 설계, AI 평가) |
+| 데이터 | DART 재무제표 + KRX 상장 목록, 상장기업 약 2,600개 |
+| 기술 | Python, FastAPI, Pydantic, pandas, SQLite, OpenAI API, React, pytest |
+
+![서비스 화면](https://github.com/KING-LEORIC/finscope-agent/raw/dev/docs/images/explore.png)
+
+재무 조건 검색, 기업 비교, 자연어 질의(Agent)를 지원하는 서비스입니다. **LLM이 재무 숫자를 지어내지 못하게 만드는 것**을 가장 중요한 설계 목표로 삼았습니다.
+
+## 2. 내가 맡은 범위
+
+| 영역 | 내용 | 위치 |
+|---|---|---|
+| 재무 계산 | 재무지표 6종, 추세 판정, 검색·필터·통계, 기업 비교 | `backend/app/finance` |
+| LLM 분석 | LLM 클라이언트, 프롬프트·스키마, 분석 보고서 생성과 검증 | `backend/app/llm` |
+| AI 평가 | 질문 세트 설계, 실제 SQLite·실제 LLM 평가, 결과 보고서 | `reports/C` |
+| 협업 | Agent·API 담당과 인터페이스(Protocol, API 계약)로 연결 | — |
+
+---
+
+## 3. 핵심 기여 3가지
+
+### ① LLM이 숫자를 지어내지 못하는 구조 설계
+
+- **문제**: LLM은 재무 수치를 그럴듯하게 만들어 낼 수 있고, 틀린 숫자는 금융 서비스의 신뢰를 무너뜨립니다.
+- **해결**
+  - 모든 수치는 서버가 `Decimal`로 계산하고, LLM에는 원본이 아니라 **사실 ID와 완성된 문장**만 전달했습니다.
+  - LLM은 작가가 아니라 **선택자**입니다. 질문과 관련된 사실을 골라 서버 문장을 그대로 배치합니다.
+  - 응답은 JSON 스키마, 사실 ID, 문장 일치, 질문 범위를 서버가 다시 검증하고, 실패하면 **규칙 기반 응답으로 대체**합니다. (결과 모드: `llm` / `fallback` / `unavailable`)
+  - LLM 호출은 호출당 20초·요청 전체 45초 제한, SDK 자동 재시도 비활성화, 오류 3종(시간 초과·공급자 실패·잘못된 출력) 분류로 직접 통제했습니다.
+- **결과**
+  - 모의 LLM이 근거 없는 외부 원인을 덧붙이면 거부하고 검증된 대체 해석으로 응답하는 시험을 통과했습니다.
+  - 실제 LLM을 켠 평가에서 응답이 인용한 **근거 ID 12,003회를 SQLite 원본 행과 대조해 불일치 0건**을 확인했습니다.
+- **배운 점**: 프롬프트로 "지어내지 마"라고 지시하는 것보다, 구조적으로 지어낼 수 없게 만들고 서버가 검증하는 편이 훨씬 확실합니다.
+
+### ② 틀린 숫자와 "아는 척"을 막는 계산·검색 설계
+
+- **문제**: 결측을 0으로 처리하거나, 기간이 맞지 않는 값을 비교하거나, 평균이 극단값에 왜곡되면 그럴듯하지만 틀린 결과가 나옵니다.
+- **해결**
+  - 계산이 불가능하면 값은 `None`, 사유는 **상태 코드 7종**(우선순위 규칙)으로 남기고, 근거 ID는 보존했습니다. 기수가 연속이 아니거나 분모가 0 이하이면 계산하지 않습니다.
+  - 추세는 **참/거짓/판정 불가** 세 값으로 구분하고, 검색에서는 "조건 불충족"과 "데이터 부족으로 판단 불가"를 따로 집계(`excluded_missing`)합니다.
+  - 기업 비교는 통화·재무제표 구분·사업연도가 다르면 거부하고, 비율 차이는 `%p`로 표시합니다.
+  - 올해·작년·특정 결산연도 질문을 사업보고서 기수에 매핑하고, 자료가 없으면 최신 결산으로 안내하도록 보완했습니다.
+- **결과**
+  - 같은 검색 결과에서 영업이익률 **평균 -249.91%, 중앙값 2.78%**로 극단값이 평균을 크게 왜곡하는 것을 확인하고, 중앙값 집계를 추가했습니다.
+  - 실제 SQLite(기본 검색 2,578개 등)에서 지표 6종의 평균·중앙값·유효 표본 수를 원값으로 다시 계산해 응답과 일치함을 확인했습니다.
+- **배운 점**: 금융 데이터에서는 "계산을 못 하는 경우"를 정확히 표현하는 일이 계산식만큼 중요합니다.
+
+### ③ 상태 코드로는 안 잡히는 오류를 찾는 평가 체계
+
+- **문제**: Agent 응답의 상태가 `OK`여도 틀린 기업이 선택되거나 검색 조건이 조용히 무시될 수 있습니다.
+- **해결**
+  - 질문 세트에 **기대 기업 코드와 조건**을 붙이고, 실제 SQLite에서 같은 조건의 직접 조회와 **건수·순서까지 대조**했습니다.
+  - 개발에 쓴 질문의 점수는 과대평가되기 쉬워서, **개발에 쓰지 않은 질문 100건을 분리**해 별도로 측정했습니다.
+  - 실제 LLM을 켠 상태의 평가를 따로 만들고, 응답 모델과 계획 경로(규칙/LLM)를 기록했습니다.
+- **결과**
+  - 질문 500건 기준 의도와 조건 충족 **245건 → 488건**, 조건을 무시하고도 정상 응답한 건 **54건 → 0건**, 분리한 최종 100건에서 **90건 충족**.
+  - 평가 중 약칭 "현대차"가 다른 기업(현대차증권)으로 해석되는 오류를 찾았고, 수정 후 같은 세트로 다시 확인했습니다.
+  - 잘못된 LLM 계획을 주입하는 시험에서 서버가 **기존 검색 조건 누락을 막지 못하는 문제**(기대 167건, 실제 486건)를 재현해 담당자에게 전달하고, 미해결 항목으로 기록했습니다.
+- **배운 점**: 점수보다 중요한 건 "어떤 질문이 어떤 이유로 실패하는지"를 같은 기준으로 반복해서 볼 수 있는 평가 세트입니다.
+
+---
+
+## 4. 검증 요약
+
+| 검증 | 결과 | 기록 |
+|---|---|---|
+| 백엔드 테스트 (팀 전체) | 501개 통과 | `backend/tests` |
+| 질문 500건 수정 전후 | 조건 충족 245 → 488 | [보고서](https://github.com/KING-LEORIC/finscope-agent/blob/dev/reports/C/testing/agent-example-questions-500-retest.md) |
+| 분리한 최종 100건 | 90건 충족 | [보고서](https://github.com/KING-LEORIC/finscope-agent/blob/dev/reports/C/testing/agent-quality-holdout-100.md) |
+| 실제 LLM 활성화 평가 (한·영 426문항) | 413건 충족, 근거 ID 12,003회 원본 대조 불일치 0건 | [보고서](https://github.com/KING-LEORIC/finscope-agent/blob/dev/reports/C/testing/agent-english-rerun-results.md) |
+| 후속 질문 인수 시험 (T12) | 시나리오 6개·질문 10개 통과 | [보고서](https://github.com/KING-LEORIC/finscope-agent/blob/dev/reports/C/testing/v8.1-t12-sqlite.md) |
+
+> 위 결과는 지정된 질문 집합에 대한 시험 기록이며, 일반적인 AI 정확도를 의미하지 않습니다. 500건 중 일부는 템플릿으로 만든 질문이고 개발에 사용했기 때문에, **분리한 100건이 더 정직한 수치**입니다.
+
+## 5. 기술 스택
+
+| 구분 | 기술 |
+|---|---|
+| Language | Python |
+| Backend | FastAPI, Pydantic, pandas, SQLite |
+| AI | OpenAI API(구조화 출력, 스키마 검증), 규칙 기반 fallback |
+| Test | pytest, 실데이터·실제 LLM 평가 스크립트 |
+| 협업 | Git, GitHub, API 계약(JSON Schema) 기반 병렬 개발 |
+
+## 6. 더 보기
+
+- 팀 저장소: [finscope-agent](https://github.com/KING-LEORIC/finscope-agent)
+- 내 커밋: `https://github.com/KING-LEORIC/finscope-agent/commits/dev?author=[GitHub 계정명]`
+- C 담당 시험 결과: [reports/C/TEST_RESULTS.md](https://github.com/KING-LEORIC/finscope-agent/blob/dev/reports/C/TEST_RESULTS.md)
