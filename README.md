@@ -4,7 +4,7 @@
 
 - GitHub: https://github.com/jinko0404
 - 이메일: kojinsug0404@gmail.com
-- 대표 프로젝트: [FinSight AI](https://github.com/KING-LEORIC/finscope-agent) (`dev` 브랜치)
+- 대표 프로젝트: [FinSight AI](https://github.com/KING-LEORIC/finscope-agent)
 
 ---
 
