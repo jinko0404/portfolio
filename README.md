@@ -4,7 +4,8 @@
 
 - GitHub: https://github.com/jinko0404
 - 이메일: kojinsug0404@gmail.com
-- 대표 프로젝트: [FinSight AI](https://github.com/KING-LEORIC/finscope-agent)
+- 팀 프로젝트 [FinSight AI — 공시 데이터 기반 기업 재무 분석](#1-프로젝트-한눈에-보기)
+- 개인 프로젝트 [PDF Report Agent — PDF 보고서 검색·비교와 원문 근거 확인](#7-pdf-report-agent)
 
 ---
 
@@ -108,3 +109,33 @@
 - 팀 저장소: [finscope-agent](https://github.com/KING-LEORIC/finscope-agent)
 - 내 커밋: `https://github.com/KING-LEORIC/finscope-agent/commits/dev?author=jinko0404`
 - C 담당 시험 결과: [reports/C/TEST_RESULTS.md](https://github.com/KING-LEORIC/finscope-agent/blob/dev/reports/C/TEST_RESULTS.md)
+
+---
+
+## 7. PDF Report Agent
+
+**기업 실적 PDF를 검색·비교하고 답변의 출처를 원문에서 확인하는 RAG 에이전트**
+
+| 항목 | 내용 |
+|---|---|
+| 기간 / 팀 | 2026.12 · 개인 프로젝트 |
+| 내 역할 | 기획, PDF 처리, 데이터 모델링, 백엔드·화면 개발, 인수 테스트 |
+| 데이터 | CJ그룹 공개 분기 경영실적 PDF |
+| 기술 | Python, FastAPI, PostgreSQL, pgvector, LangChain, GPT Luna, 바닐라 JavaScript, pytest |
+
+![분기 영업이익 비교와 보고서 13쪽 원문 근거 조회 화면](https://raw.githubusercontent.com/jinko0404/pdf-report-agent/main/docs/images/demo-compare-source.png)
+
+### 핵심 구현
+
+- **보고서 등록부터 원문 확인까지** — PDF의 본문과 표를 페이지별로 추출하고, 검토·확정된 버전을 색인했습니다. 키워드와 벡터 검색 순위를 RRF로 결합해 답변에 근거가 된 보고서 쪽을 연결했습니다.
+- **비교 기준을 명시하는 재무 계산** — GPT Luna가 질문을 해석하면 서버가 PostgreSQL에서 실적 기간과 집계 기준이 맞는 셀을 고르고 Python `Decimal`로 계산합니다. 같은 2024년 4분기 연결 영업이익도 당시 발표값 **6,301억 원**과 후속 보고서의 비교값 **6,270억 원**을 각각 출처와 함께 표시합니다.
+- **추출 실패를 재시험으로 검증** — CJ ENM의 영업이익이 본문에는 있었지만 표 셀로 추출되지 않아 계산이 보류된 사례를 재현했습니다. 계열사 표를 복구한 뒤 **−304억 원 → 353억 원, +657억 원·흑자 전환**을 원문 근거와 함께 확인했습니다.
+
+### 검증과 지원 범위
+
+인수 테스트 v1.1의 고정 시나리오에서 그룹별 첫 결과 **11/21**에서 최종 **21/21**을 확인했습니다. 자연어 비교와 공식 인수 테스트는 첫 실패와 수정 후 재시험을 함께 기록했습니다. 새 클론에서도 PDF 등록·확정부터 질의·원문 조회까지 검증했고, GPT Luna 키와 임베딩 캐시 없이 키워드 검색이 동작하는 것을 별도로 확인했습니다.
+
+CJ의 텍스트 기반 실적 보고서를 중심으로 검증했습니다. 초기 양식 일부에는 표 비교 제약이 있으며, 스캔 PDF의 OCR과 처음 보는 질문에 대한 일반화 평가는 후속 범위입니다.
+
+- [프로젝트 저장소 및 실행 방법](https://github.com/jinko0404/pdf-report-agent)
+- [인수 테스트 결과와 롤백 기록](https://github.com/jinko0404/pdf-report-agent/blob/main/report/mvp-acceptance-results.md#실데이터-경계-테스트-첫-실행)
